@@ -34,11 +34,11 @@ Full-stack developer & open-source contributor focused on **Python (FastAPI)**, 
 
 Contributing bug fixes, performance/DoS hardening, cross-platform compatibility fixes, and i18n improvements to active open-source projects:
 
-- [**erkamyaman/unslop-anything**](https://github.com/erkamyaman/unslop-anything) — CSS `:focus-visible` rule detection & `SCAN_BUDGET` quadratic-time DoS hardening ([#630](https://github.com/erkamyaman/unslop-anything/pull/630), [#649](https://github.com/erkamyaman/unslop-anything/pull/649), [#657](https://github.com/erkamyaman/unslop-anything/pull/657))
+- [**erkamyaman/unslop-anything**](https://github.com/erkamyaman/unslop-anything) — CSS `:focus-visible` detection, `SCAN_BUDGET` quadratic-time DoS hardening, MUI/Motion/Flutter/SwiftUI rule fixes ([#630](https://github.com/erkamyaman/unslop-anything/pull/630), [#649](https://github.com/erkamyaman/unslop-anything/pull/649), [#657](https://github.com/erkamyaman/unslop-anything/pull/657), [#673](https://github.com/erkamyaman/unslop-anything/pull/673), [#674](https://github.com/erkamyaman/unslop-anything/pull/674), [#675](https://github.com/erkamyaman/unslop-anything/pull/675) — Merged)
+- [**melgarafael/DeskcommCRM**](https://github.com/melgarafael/DeskcommCRM) — Audit detail localization (`pt-BR` / `es`) ([#5651](https://github.com/melgarafael/DeskcommCRM/pull/5651) — Merged)
+- [**ShisatoYano/AutonomousVehicleControlBeginnersGuide**](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) — `BinaryOccupancyGrid` upper-bound rounding fix & unit tests ([#398](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/398) — Merged)
 - [**repowise-dev/repowise**](https://github.com/repowise-dev/repowise) — ICU number formatting for docs tree counts & Windows POSIX ADR path normalization ([#6881](https://github.com/repowise-dev/repowise/pull/6881), [#6882](https://github.com/repowise-dev/repowise/pull/6882))
-- [**melgarafael/DeskcommCRM**](https://github.com/melgarafael/DeskcommCRM) — Audit detail localization (`pt-BR` / `es`) ([#5651](https://github.com/melgarafael/DeskcommCRM/pull/5651))
 - [**Nano-Collective/nanocoder**](https://github.com/Nano-Collective/nanocoder) — `git_log` rename-following (`--follow`) support ([#2576](https://github.com/Nano-Collective/nanocoder/pull/2576))
-- [**ShisatoYano/AutonomousVehicleControlBeginnersGuide**](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) — `BinaryOccupancyGrid` upper-bound rounding fix & unit tests ([#398](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/398))
 - [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph) — Legacy storage backend cleanup ([#1290](https://github.com/trustgraph-ai/trustgraph/pull/1290))
 - [**xorbitsai/xagent**](https://github.com/xorbitsai/xagent) — Multi-user progress task ID isolation fix ([#4147](https://github.com/xorbitsai/xagent/pull/4147))
 
