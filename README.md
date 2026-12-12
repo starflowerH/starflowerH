@@ -32,12 +32,12 @@ Full-stack developer & open-source contributor focused on **Python (FastAPI)**, 
 
 ### 🌍 Open-Source Contributions
 
-Contributing bug fixes, performance/DoS hardening, accessibility improvements, cross-platform compatibility fixes, and i18n across active open-source projects (**28 merged PRs** and counting):
+Contributing bug fixes, performance/DoS hardening, accessibility improvements, cross-platform compatibility fixes, and i18n across active open-source projects (**30 merged PRs** and counting):
 
 #### ✅ Merged Highlights
-- [**langgenius/dify**](https://github.com/langgenius/dify) *(162k★)* — Korean keyword extraction fix & unit test coverage ([#47843](https://github.com/langgenius/dify/pull/47843))
+- [**langgenius/dify**](https://github.com/langgenius/dify) *(162k★)* — Pyrefly static type-check fixes across backend services ([#47843](https://github.com/langgenius/dify/pull/47843))
 - [**repowise-dev/repowise**](https://github.com/repowise-dev/repowise) *(8.5k★)* — 3 merged PRs covering ICU number formatting, Windows POSIX ADR path normalization, and lossless editor-file appending ([#6881](https://github.com/repowise-dev/repowise/pull/6881), [#6882](https://github.com/repowise-dev/repowise/pull/6882), [#6978](https://github.com/repowise-dev/repowise/pull/6978))
-- [**melgarafael/DeskcommCRM**](https://github.com/melgarafael/DeskcommCRM) *(5.7k★)* — Audit detail localization (`pt-BR` / `es`) ([#5651](https://github.com/melgarafael/DeskcommCRM/pull/5651))
+- [**melgarafael/DeskcommCRM**](https://github.com/melgarafael/DeskcommCRM) *(5.7k★)* — 3 merged PRs covering SIP trunk update-without-password fix, SQL `NULL NOT IN` lead listing/count fix, and audit detail localization ([#5651](https://github.com/melgarafael/DeskcommCRM/pull/5651), [#6011](https://github.com/melgarafael/DeskcommCRM/pull/6011), [#6012](https://github.com/melgarafael/DeskcommCRM/pull/6012))
 - [**erkamyaman/unslop-anything**](https://github.com/erkamyaman/unslop-anything) *(3.1k★)* — 18 merged PRs covering CSS `:focus-visible` detection, `SCAN_BUDGET` quadratic-time DoS hardening, Flutter/Tabler/MUI/Motion/SwiftUI rules, and monospace font pairing ([#630](https://github.com/erkamyaman/unslop-anything/pull/630), [#649](https://github.com/erkamyaman/unslop-anything/pull/649), [#657](https://github.com/erkamyaman/unslop-anything/pull/657), [#673](https://github.com/erkamyaman/unslop-anything/pull/673)–[#675](https://github.com/erkamyaman/unslop-anything/pull/675), [#762](https://github.com/erkamyaman/unslop-anything/pull/762)–[#767](https://github.com/erkamyaman/unslop-anything/pull/767), [#770](https://github.com/erkamyaman/unslop-anything/pull/770), [#771](https://github.com/erkamyaman/unslop-anything/pull/771), [#773](https://github.com/erkamyaman/unslop-anything/pull/773), [#885](https://github.com/erkamyaman/unslop-anything/pull/885)–[#887](https://github.com/erkamyaman/unslop-anything/pull/887))
 - [**Nano-Collective/nanocoder**](https://github.com/Nano-Collective/nanocoder) *(2.6k★)* — `git_log` rename-following (`--follow`) support ([#2576](https://github.com/Nano-Collective/nanocoder/pull/2576))
 - [**ShisatoYano/AutonomousVehicleControlBeginnersGuide**](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) *(2.0k★)* — `BinaryOccupancyGrid` upper-bound rounding fix & unit tests ([#398](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/398))
@@ -55,7 +55,7 @@ Contributing bug fixes, performance/DoS hardening, accessibility improvements, c
 
 ### 🏆 GitHub Achievements & Community Q&A
 
-- **Unlocked**: 🦈 **Pull Shark Bronze (`x2`)** *(28 merged PRs)*, 🧠 **Galaxy Brain** *(5 accepted Q&A answers in [`evcc-io/evcc#36932`](https://github.com/evcc-io/evcc/discussions/36932), [`Clooos/Bubble-Card#2744`](https://github.com/Clooos/Bubble-Card/discussions/2744), [`dbuezas/lovelace-plotly-graph-card#738`](https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/738), [`LinuxBeginnings/Hyprland-Dots#178`](https://github.com/LinuxBeginnings/Hyprland-Dots/discussions/178), [`agessaman/meshcore-bot#411`](https://github.com/agessaman/meshcore-bot/discussions/411))*, ⚡ **Quickdraw**, 🤪 **YOLO**
+- **Unlocked**: 🦈 **Pull Shark Bronze (`x2`)** *(30 merged PRs)*, 🧠 **Galaxy Brain** *(5 accepted Q&A answers in [`evcc-io/evcc#36932`](https://github.com/evcc-io/evcc/discussions/36932), [`Clooos/Bubble-Card#2744`](https://github.com/Clooos/Bubble-Card/discussions/2744), [`dbuezas/lovelace-plotly-graph-card#738`](https://github.com/dbuezas/lovelace-plotly-graph-card/discussions/738), [`LinuxBeginnings/Hyprland-Dots#178`](https://github.com/LinuxBeginnings/Hyprland-Dots/discussions/178), [`agessaman/meshcore-bot#411`](https://github.com/agessaman/meshcore-bot/discussions/411))*, ⚡ **Quickdraw**, 🤪 **YOLO**
 
 ---
 
