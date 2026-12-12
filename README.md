@@ -47,9 +47,11 @@ Contributing bug fixes, performance/DoS hardening, accessibility improvements, c
 #### 🔧 Active PRs Under Review
 - [**langgenius/dify**](https://github.com/langgenius/dify) *(162k★)* — Korean keyword extraction & error handling improvements ([#47845](https://github.com/langgenius/dify/pull/47845), [#47846](https://github.com/langgenius/dify/pull/47846))
 - [**crewAIInc/crewAI**](https://github.com/crewAIInc/crewAI) *(61k★)* — Core reliability & test fixes ([#10240](https://github.com/crewAIInc/crewAI/pull/10240), [#10254](https://github.com/crewAIInc/crewAI/pull/10254))
+- [**openchamber/openchamber**](https://github.com/openchamber/openchamber) *(13.7k★)* — Windows swap-probe latency removal, bundled `effect` plugin-runtime dedupe, and atomic symlink-preserving settings publication *(all 3 CI green & bot `PASS`)* ([#8612](https://github.com/openchamber/openchamber/pull/8612), [#8614](https://github.com/openchamber/openchamber/pull/8614), [#8615](https://github.com/openchamber/openchamber/pull/8615))
 - [**anthropics/claude-code-action**](https://github.com/anthropics/claude-code-action) *(10.2k★)* — SHA-256 repository PR head SHA validation in `setupBranch` *(approved)* ([#2146](https://github.com/anthropics/claude-code-action/pull/2146))
 - [**repowise-dev/repowise**](https://github.com/repowise-dev/repowise) *(8.5k★)* — Per-branch regex alternation narrowing, orphan vector pruning on `update`, and Fix-first verify count/tie-break ([#7334](https://github.com/repowise-dev/repowise/pull/7334), [#7335](https://github.com/repowise-dev/repowise/pull/7335), [#7336](https://github.com/repowise-dev/repowise/pull/7336))
 - [**twisted/twisted**](https://github.com/twisted/twisted) *(6.0k★)* — RFC 1939 POP3 `USER`/`PASS` state validation in `TRANSACTION` state ([#12972](https://github.com/twisted/twisted/pull/12972))
+- [**Yeachan-Heo/gajae-code**](https://github.com/Yeachan-Heo/gajae-code) *(3.2k★)* — Notification opt-out lifecycle suppression across Telegram/Discord/Slack and ACP JSON-RPC `-32601` unsupported method responses ([#8388](https://github.com/Yeachan-Heo/gajae-code/pull/8388), [#8389](https://github.com/Yeachan-Heo/gajae-code/pull/8389))
 
 ---
 
